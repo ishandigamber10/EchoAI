@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+torchaudio
+librosa
+soundfile
+ffmpeg-python
+pydub
+python-multipart
+ chatterbox-tts==0.1.7  # Disabled - see model_loader.py

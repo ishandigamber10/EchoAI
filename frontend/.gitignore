@@ -1,0 +1,123 @@
+
+# Operating System
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# Python
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# Virtual Environment
+
+.venv/
+venv/
+env/
+ENV/
+
+
+# Python Packaging
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+
+# FastAPI
+
+*.log
+logs/
+tmp/
+temp/
+
+
+# Environment Variables
+
+.env
+.env.*
+!.env.example
+
+
+# IDE
+
+.vscode/
+.idea/
+*.swp
+
+
+# Node
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+
+# Vite
+
+dist/
+
+
+# React
+
+coverage/
+
+
+# Audio Files
+
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+
+# Generated Outputs
+
+outputs/
+generated/
+uploads/
+
+
+# AI Models
+
+models/
+checkpoints/
+weights/
+cache/
+
+
+# HuggingFace
+
+.huggingface/
+.cache/
+hf_cache/
+
+
+# PyTorch
+
+torch_cache/
+
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+
+# Testing
+
+.pytest_cache/
+.mypy_cache/
+
+
+# Miscellaneous
+
+structure.txt
+installed_packages.txt
+*.bak
+*.tmp

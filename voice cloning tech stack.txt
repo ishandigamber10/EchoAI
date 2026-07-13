@@ -1,0 +1,230 @@
+e're no longer building a college project. We're building a SaaS-style AI application.
+
+🏗️ Final Architecture (Production)
+                        Internet
+                            │
+                            ▼
+                    Cloudflare (HTTPS)
+                            │
+          ┌─────────────────┴─────────────────┐
+          ▼                                   ▼
+     Vercel Frontend                    FastAPI Backend
+   (React + TypeScript)               (GPU Inference API)
+          │                                   │
+          │                                   ▼
+          │                           Voice Cloning Model
+          │                                   │
+          ▼                                   ▼
+     Upload Voice                    Generated Audio
+          │                                   │
+          └────────────── REST API ───────────┘
+Tech Stack
+Frontend
+React
+Vite
+TypeScript
+Tailwind
+ShadCN
+Framer Motion
+
+Hosted on
+
+✅ Vercel
+
+Backend
+FastAPI
+Uvicorn
+PyTorch
+Modern voice cloning model
+FFmpeg
+
+Hosted on
+
+GPU cloud
+
+Storage
+
+Instead of storing everything locally:
+
+Audio Uploads
+
+↓
+
+Cloud Storage
+
+↓
+
+Generated Audio
+
+↓
+
+Temporary Signed URL
+
+Options:
+
+Cloudflare R2 ⭐⭐⭐⭐⭐
+AWS S3
+Supabase Storage
+
+I'd pick Cloudflare R2 because:
+
+cheap
+no egress fees
+easy API
+Database
+
+Supabase PostgreSQL
+
+Tables
+
+users
+
+voices
+
+generations
+
+downloads
+Authentication
+
+Recruiters love authentication.
+
+We'll support
+
+Google Login
+GitHub Login
+
+using
+
+Supabase Auth
+
+Features
+Dashboard
+Voices
+
+History
+
+Generate
+
+Settings
+Voice Library
+
+Instead of uploading every time
+
+My Voices
+
+↓
+
+Professional
+
+↓
+
+Dad
+
+↓
+
+Myself
+
+↓
+
+Friend
+Generation History
+Prompt
+
+↓
+
+Audio
+
+↓
+
+Download
+
+↓
+
+Delete
+Waveform
+
+Professional waveform while recording.
+
+Live Progress
+Uploading...
+
+Processing...
+
+Generating...
+
+Done
+
+No fake loading bars.
+
+Streaming
+
+Instead of waiting
+
+20 sec
+
+↓
+
+Download
+
+We'll stream the generated audio.
+
+Deployment
+Frontend
+
+Vercel
+
+Free
+
+Automatic deployment
+
+GitHub integration
+
+Backend
+
+For GPU inference, avoid free services—they won't provide the GPU resources a voice cloning model needs.
+
+Good options include:
+
+RunPod
+Modal
+Replicate
+Hugging Face Inference Endpoints
+
+We'll choose based on cost, performance, and deployment simplicity.
+
+Domain
+
+Eventually
+
+voiceclone.ai
+
+or
+
+clonevoice.tech
+Resume Impact
+
+Instead of saying
+
+Built a Voice Cloning website
+
+You'll be able to say
+
+Developed and deployed a cloud-native AI Voice Cloning platform using React, FastAPI, GPU-accelerated inference, cloud object storage, PostgreSQL, and CI/CD. Implemented secure authentication, scalable REST APIs, asynchronous audio processing, and production deployment.
+
+That's a very different level of project.
+
+Features Recruiters Actually Notice
+
+We'll add things that demonstrate engineering depth:
+
+✅ Dockerized backend
+✅ Environment-based configuration
+✅ GitHub Actions for CI
+✅ Health and readiness endpoints
+✅ Request validation
+✅ Structured logging
+✅ Error monitoring
+✅ Secure file uploads
+✅ Rate limiting
+✅ Responsive UI
+✅ Mobile support

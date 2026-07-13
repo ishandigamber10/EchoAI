@@ -1,0 +1,53 @@
+# Git
+.git
+.github
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/.mypy_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Node
+**/node_modules/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+
+# Testing
+coverage/
+
+# Documentation
+screenshots/
+docs/
+
+# Temporary
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git Ignore
+.gitignore
+
+# Environment
+.env
+.env.*
